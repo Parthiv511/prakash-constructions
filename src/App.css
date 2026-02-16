@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+  scroll-behavior: smooth;
+}
+
+.app {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ================= HEADER ================= */
+
+.header {
+  height: 65px;
+  width: 100%;
+  background: #f4f6f9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  height: 45px;
+}
+
+.brand {
+  font-size: 20px;
+  font-weight: 700;
+  color: #f4a000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f4a000;
+}
+
+.header-right {
+  font-size: 16px;
+  font-weight: 600;
+  color: #e63946;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+}
+
+canvas {
+  width: 100% !important;
+  height: 100% !important;
+}
+
+.hero-text {
+  position: absolute;
+  bottom: 120px;
+  left: 60px;
+  color: white;
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-text h1 span {
+  color: #f4c430;
+}
+
+.hero-text p {
+  margin-top: 15px;
+  font-size: 18px;
+}
+
+/* ================= ABOUT ================= */
+
+.about-section {
+  padding: 100px 15%;
+  background: #ffffff;
+  text-align: center;
+}
+
+.about-section h2 {
+  font-size: 36px;
+  margin-bottom: 30px;
+  color: #222;
+}
+
+.about-section p {
+  margin-bottom: 20px;
+  line-height: 1.7;
+  color: #555;
+}
+
+/* ================= PROJECTS ================= */
+
+.projects-section {
+  padding: 100px 10%;
+  background: #f9f9f9;
+}
+
+.projects-section h2 {
+  text-align: center;
+  font-size: 36px;
+  margin-bottom: 60px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 40px;
+}
+
+.project-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-8px);
+}
+
+.project-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.project-card h3 {
+  padding: 20px 20px 10px;
+  font-size: 20px;
+}
+
+.project-card p {
+  padding: 0 20px 20px;
+  color: #666;
+}
